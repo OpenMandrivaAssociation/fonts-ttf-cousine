@@ -4,7 +4,7 @@ Release:	2
 Summary:	Cousine ttf fonts
 License:	Apache License v2.00
 Group:		System/Fonts/True type
-Url:		https://www.ascenderfonts.com/
+Url:		https://fonts.google.com/specimen/Cousine
 Source0:	%{name}-%version.tar.gz
 BuildArch:	noarch
 
